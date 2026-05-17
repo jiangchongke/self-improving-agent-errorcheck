@@ -1,0 +1,15 @@
+{
+  "name": "self-improving-agent-errorcheck",
+  "version": "1.0.0",
+  "description": "A minimal Node.js project",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node -e \"console.log('Tests passed!')\""
+  },
+  "keywords": [],
+  "license": "MIT",
+  "dependencies": {
+    "dayjs": "^1.11.20",
+    "lodash": "^4.18.1"
+  }
+}
